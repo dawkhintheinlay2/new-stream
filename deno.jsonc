@@ -1,0 +1,13 @@
+{
+  "entry": "main.ts",
+  "tasks": {
+    "dev": "deno run --watch --allow-net --allow-env --allow-kv main.ts"
+  },
+  "permissions": {
+    "kv": true,
+    "net": true,
+    "env": [
+      "ADMIN_TOKEN"
+    ]
+  }
+}
